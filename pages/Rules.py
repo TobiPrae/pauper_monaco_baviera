@@ -49,8 +49,9 @@ st.markdown("""
 
 st.divider()
 st.subheader("Hall of Fame")
-col1, col2, col3, col4 = st.columns(4)
+col1, col2, col3, col4, col5 = st.columns(5)
 col1.image("assets/202501.png", caption="TobiP (2025-01)", width=150)
 col2.image("assets/202601.png", caption="Pat (2026-01)", width=150)
 col3.image("assets/202602.png", caption="Juri (2026-02)", width=150)
 col4.image("assets/202603.png", caption="TobiS (2026-03)", width=150)
+col5.image("assets/202604.png", caption="Konne (2026-04)", width=150)
